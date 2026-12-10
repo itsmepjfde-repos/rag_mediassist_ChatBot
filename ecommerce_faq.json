@@ -1,0 +1,404 @@
+{
+  "documents": [
+    {
+      "id": "ecommerce-001",
+      "text": "Clothing size charts match body measurements to brand-specific sizing more reliably than usual-size labels because sizes vary between brands."
+    },
+    {
+      "id": "ecommerce-002",
+      "text": "A roomier size often suits fitted clothing, while the garment cut and brand size chart determine the best fit."
+    },
+    {
+      "id": "ecommerce-003",
+      "text": "Garment care labels specify washing, drying, and ironing methods suited to each fabric and construction."
+    },
+    {
+      "id": "ecommerce-004",
+      "text": "Product colors can appear different across screens and lighting, so written color descriptions and customer photos provide useful context."
+    },
+    {
+      "id": "ecommerce-005",
+      "text": "Product listings identify fabric composition, including materials such as cotton, polyester, linen, and blends."
+    },
+    {
+      "id": "ecommerce-006",
+      "text": "The Dell 101 is positioned in this sample catalog as a high-performance laptop for demanding multitasking, with the selected processor and memory configuration determining its actual capability."
+    },
+    {
+      "id": "ecommerce-007",
+      "text": "Laptop memory capacity affects how smoothly a computer handles multiple applications, and upgradeability varies by model."
+    },
+    {
+      "id": "ecommerce-008",
+      "text": "A laptop's usable storage is lower than its advertised capacity because the operating system and preinstalled software occupy space."
+    },
+    {
+      "id": "ecommerce-009",
+      "text": "Monitor compatibility depends on matching its input ports and supported resolution with the computer's available outputs."
+    },
+    {
+      "id": "ecommerce-010",
+      "text": "Phone storage needs depend on the number of photos, videos, applications, and offline files kept on the device."
+    },
+    {
+      "id": "ecommerce-011",
+      "text": "A phone case must match the exact phone model and generation because camera layouts, dimensions, and button positions can differ."
+    },
+    {
+      "id": "ecommerce-012",
+      "text": "A charger must match the device connector and supported charging standards, and reputable products should meet applicable safety requirements."
+    },
+    {
+      "id": "ecommerce-013",
+      "text": "Bluetooth headphones pair by entering pairing mode and selecting the device from a phone or computer's Bluetooth settings."
+    },
+    {
+      "id": "ecommerce-014",
+      "text": "Headphone battery life varies with volume, active noise cancellation, connection type, and battery age."
+    },
+    {
+      "id": "ecommerce-015",
+      "text": "A headphone water-resistance rating describes limited protection and does not automatically mean the product can be submerged."
+    },
+    {
+      "id": "ecommerce-016",
+      "text": "Induction-compatible cookware has a base designed for induction stoves, and the product listing identifies supported cooktop types."
+    },
+    {
+      "id": "ecommerce-017",
+      "text": "Nonstick cookware lasts longer when used with suitable utensils and cared for according to the manufacturer's instructions."
+    },
+    {
+      "id": "ecommerce-018",
+      "text": "Kitchen appliances must match the voltage and plug requirements of the electrical system where they will be used."
+    },
+    {
+      "id": "ecommerce-019",
+      "text": "Air purifier capacity is matched to room area, and larger or open-plan spaces generally need higher-capacity models."
+    },
+    {
+      "id": "ecommerce-020",
+      "text": "Vacuum filter cleaning and replacement intervals depend on the filter type, usage, dust levels, and manufacturer's instructions."
+    },
+    {
+      "id": "ecommerce-021",
+      "text": "Furniture product listings state whether an item arrives assembled or requires assembly and identify included hardware or tools."
+    },
+    {
+      "id": "ecommerce-022",
+      "text": "A sofa's width, depth, and height must fit both the room and the delivery route through doors, halls, stairs, and elevators."
+    },
+    {
+      "id": "ecommerce-023",
+      "text": "Mattress firmness descriptions are subjective, and comfort depends on personal preference and sleeping position."
+    },
+    {
+      "id": "ecommerce-024",
+      "text": "Rug dimensions determine how the rug fits a room and how nearby furniture aligns with its edges."
+    },
+    {
+      "id": "ecommerce-025",
+      "text": "Lamp compatibility depends on the bulb socket, maximum wattage, and bulb shape specified on the lamp or in its manual."
+    },
+    {
+      "id": "ecommerce-026",
+      "text": "Curtain measurements describe either individual panels or a pair, so the listing's measurement convention affects the required quantity."
+    },
+    {
+      "id": "ecommerce-027",
+      "text": "Fitted sheet sizing depends on both mattress dimensions and pocket depth, especially when a mattress topper is used."
+    },
+    {
+      "id": "ecommerce-028",
+      "text": "Nike running shoes are designed for athletic use, and a sport-specific model is generally a better choice for sports than casual footwear."
+    },
+    {
+      "id": "ecommerce-029",
+      "text": "Shoe fit varies by brand and model, so foot measurements and the manufacturer's size chart provide a more reliable size selection."
+    },
+    {
+      "id": "ecommerce-030",
+      "text": "Leather and synthetic shoes differ in feel, care requirements, breathability, and durability according to their exact materials."
+    },
+    {
+      "id": "ecommerce-031",
+      "text": "Sneaker cleaning methods depend on the shoe materials, and machine washing is appropriate only when the manufacturer permits it."
+    },
+    {
+      "id": "ecommerce-032",
+      "text": "Jewelry material and plating details identify its metal composition, which matters to shoppers with metal sensitivities."
+    },
+    {
+      "id": "ecommerce-033",
+      "text": "A watch water-resistance rating reflects specified test conditions and does not guarantee suitability for every water activity."
+    },
+    {
+      "id": "ecommerce-034",
+      "text": "Skincare product ingredients, directions, and warnings describe intended use, while individual sensitivities vary between users."
+    },
+    {
+      "id": "ecommerce-035",
+      "text": "Sunscreen labels state sun-protection information, water-resistance duration, and directions for application and reapplication."
+    },
+    {
+      "id": "ecommerce-036",
+      "text": "Makeup shade swatches can look different under varying screens and lighting, so shade descriptions provide additional comparison information."
+    },
+    {
+      "id": "ecommerce-037",
+      "text": "Cosmetic packaging provides expiry or period-after-opening guidance that indicates when a product should no longer be used."
+    },
+    {
+      "id": "ecommerce-038",
+      "text": "Shampoo descriptions identify intended hair types, ingredients, and uses, while individual results vary between users."
+    },
+    {
+      "id": "ecommerce-039",
+      "text": "Perfume stays closer to its original condition when kept closed and away from direct sunlight, heat, and large temperature changes."
+    },
+    {
+      "id": "ecommerce-040",
+      "text": "Running shoes differ in fit, cushioning, and intended surface, so sport and terrain influence which model is most suitable."
+    },
+    {
+      "id": "ecommerce-041",
+      "text": "Yoga mats vary in length, thickness, material, surface texture, and cleaning requirements."
+    },
+    {
+      "id": "ecommerce-042",
+      "text": "Dumbbell listings distinguish the weight of each dumbbell from the combined weight of a pair."
+    },
+    {
+      "id": "ecommerce-043",
+      "text": "Bicycle frame sizing depends on rider measurements and the manufacturer's model-specific size chart."
+    },
+    {
+      "id": "ecommerce-044",
+      "text": "Bicycle helmets require a secure fit and should be replaced according to manufacturer guidance after impact or visible damage."
+    },
+    {
+      "id": "ecommerce-045",
+      "text": "Tent capacity ratings describe sleeping space and may leave limited room for personal gear."
+    },
+    {
+      "id": "ecommerce-046",
+      "text": "Sleeping bag temperature ratings depend on the rating method and use conditions stated by the manufacturer."
+    },
+    {
+      "id": "ecommerce-047",
+      "text": "Backpack capacity and dimensions determine how much gear it carries and whether it fits storage or carry-on requirements."
+    },
+    {
+      "id": "ecommerce-048",
+      "text": "Paperback and hardcover editions of a book can differ in binding, dimensions, page count, and edition details."
+    },
+    {
+      "id": "ecommerce-049",
+      "text": "E-book compatibility depends on file format, reading application, supported devices, and any digital-rights restrictions."
+    },
+    {
+      "id": "ecommerce-050",
+      "text": "Toy age labels and safety warnings identify the intended age range and potential hazards such as small parts."
+    },
+    {
+      "id": "ecommerce-051",
+      "text": "Board game listings state player count, recommended age, and typical playing time to help buyers compare games."
+    },
+    {
+      "id": "ecommerce-052",
+      "text": "Baby clothing size charts use measurements such as height or weight, and sizing can vary between brands."
+    },
+    {
+      "id": "ecommerce-053",
+      "text": "Stroller listings specify child age and weight limits, folded dimensions, safety features, and compatible accessories."
+    },
+    {
+      "id": "ecommerce-054",
+      "text": "Baby monitor features vary by connection type, range, power source, privacy controls, and supported account requirements."
+    },
+    {
+      "id": "ecommerce-055",
+      "text": "Pet food labels identify species, life stage, ingredients, and feeding directions for the listed formula."
+    },
+    {
+      "id": "ecommerce-056",
+      "text": "Dog toys differ in size, materials, and intended chewing strength, and damaged toys should be replaced."
+    },
+    {
+      "id": "ecommerce-057",
+      "text": "Cat litter options differ in material, texture, odor-control features, and disposal instructions."
+    },
+    {
+      "id": "ecommerce-058",
+      "text": "Aquarium filters are selected according to tank volume, flow rate, aquarium inhabitants, and maintenance requirements."
+    },
+    {
+      "id": "ecommerce-059",
+      "text": "Blender jug capacity determines typical batch size, while recommended working capacity may be lower than total volume."
+    },
+    {
+      "id": "ecommerce-060",
+      "text": "Coffee machines use different formats, including whole beans, ground coffee, pods, or capsules."
+    },
+    {
+      "id": "ecommerce-061",
+      "text": "Reusable water bottles vary in capacity, material, lid design, insulation, and cleaning requirements."
+    },
+    {
+      "id": "ecommerce-062",
+      "text": "Insulated bottle care instructions vary by bottle and lid materials, and some products require hand washing."
+    },
+    {
+      "id": "ecommerce-063",
+      "text": "Printer ink cartridges must match the exact printer model and region listed by the manufacturer."
+    },
+    {
+      "id": "ecommerce-064",
+      "text": "Third-party printer cartridges vary in compatibility, so the exact printer model should be listed as supported."
+    },
+    {
+      "id": "ecommerce-065",
+      "text": "Wi-Fi router specifications include supported standards, internet connection compatibility, coverage guidance, and network ports."
+    },
+    {
+      "id": "ecommerce-066",
+      "text": "Actual router coverage varies with walls, building materials, interference, device placement, and connected devices."
+    },
+    {
+      "id": "ecommerce-067",
+      "text": "Smart bulbs connect through different methods, including Wi-Fi, Bluetooth, or a compatible smart-home hub."
+    },
+    {
+      "id": "ecommerce-068",
+      "text": "Smart-home device compatibility depends on the supported ecosystem and may require a hub, account, or subscription."
+    },
+    {
+      "id": "ecommerce-069",
+      "text": "Home security cameras differ in resolution, storage, power, connectivity, privacy controls, and subscription requirements."
+    },
+    {
+      "id": "ecommerce-070",
+      "text": "Video game compatibility depends on the exact console platform, game edition, region, age rating, and online-service requirements."
+    },
+    {
+      "id": "ecommerce-071",
+      "text": "Digital game codes can be region-restricted and must match the account region used for redemption."
+    },
+    {
+      "id": "ecommerce-072",
+      "text": "Game controller compatibility depends on the console or computer platform, connection type, and supported features."
+    },
+    {
+      "id": "ecommerce-073",
+      "text": "Software licenses specify duration, device limits, renewal terms, and included features."
+    },
+    {
+      "id": "ecommerce-074",
+      "text": "Digital gift cards include redemption instructions, supported regions, and terms that vary by retailer."
+    },
+    {
+      "id": "ecommerce-075",
+      "text": "Order tracking links show carrier updates after a parcel is scanned into the delivery network."
+    },
+    {
+      "id": "ecommerce-076",
+      "text": "Tracking updates can pause between carrier scans or during busy periods without indicating that an order is lost."
+    },
+    {
+      "id": "ecommerce-077",
+      "text": "Delivery address changes are most likely before fulfillment or shipment and depend on seller and carrier policies."
+    },
+    {
+      "id": "ecommerce-078",
+      "text": "Shipping costs vary with destination, delivery method, seller, and the size of the ordered items."
+    },
+    {
+      "id": "ecommerce-079",
+      "text": "International delivery availability depends on destination, seller, product restrictions, and checkout options."
+    },
+    {
+      "id": "ecommerce-080",
+      "text": "Import duties, taxes, and handling fees depend on destination-country rules and may be charged separately from the order price."
+    },
+    {
+      "id": "ecommerce-081",
+      "text": "Available payment methods vary by seller, location, and currency and are displayed during checkout."
+    },
+    {
+      "id": "ecommerce-082",
+      "text": "Saved payment details are protected by account security practices and the retailer's payment and privacy policies."
+    },
+    {
+      "id": "ecommerce-083",
+      "text": "Installment plan eligibility and cost depend on the provider, order value, location, repayment schedule, and applicable fees."
+    },
+    {
+      "id": "ecommerce-084",
+      "text": "Price adjustment eligibility varies by seller and can depend on the purchase date and promotion terms."
+    },
+    {
+      "id": "ecommerce-085",
+      "text": "Discount eligibility depends on promotion dates, qualifying products, minimum spend, and offer exclusions."
+    },
+    {
+      "id": "ecommerce-086",
+      "text": "Promo codes may be limited to selected products or orders and may not combine with other offers."
+    },
+    {
+      "id": "ecommerce-087",
+      "text": "Product availability can change quickly, and an item placed in a cart is not always reserved."
+    },
+    {
+      "id": "ecommerce-088",
+      "text": "A backordered item is awaiting new stock, and its estimated availability and cancellation terms depend on the seller."
+    },
+    {
+      "id": "ecommerce-089",
+      "text": "A preorder reserves a product scheduled for future release, with shipping dates, payment timing, and cancellation terms set by the seller."
+    },
+    {
+      "id": "ecommerce-090",
+      "text": "Return periods and eligibility vary by seller, product category, and item condition."
+    },
+    {
+      "id": "ecommerce-091",
+      "text": "Opened-product return eligibility varies, especially for hygiene items, software, customized products, and restricted categories."
+    },
+    {
+      "id": "ecommerce-092",
+      "text": "Product exchanges may be handled as a direct size swap or as a return followed by a new order, depending on seller policy."
+    },
+    {
+      "id": "ecommerce-093",
+      "text": "Refund timing depends on seller processing and the time required for the original payment provider to post the funds."
+    },
+    {
+      "id": "ecommerce-094",
+      "text": "Photos of damaged packaging and products help document a delivery issue when contacting the seller through the order support page."
+    },
+    {
+      "id": "ecommerce-095",
+      "text": "Warranty documents specify coverage, duration, exclusions, proof-of-purchase requirements, and the claim process."
+    },
+    {
+      "id": "ecommerce-096",
+      "text": "Authorized sellers, model numbers, packaging details, and manufacturer confirmation help buyers assess product authenticity."
+    },
+    {
+      "id": "ecommerce-097",
+      "text": "Marketplace sellers may set shipping, return, and warranty terms that differ from the platform's own terms."
+    },
+    {
+      "id": "ecommerce-098",
+      "text": "Recent customer reviews describe individual experiences and can provide context about product fit, durability, and listed features."
+    },
+    {
+      "id": "ecommerce-099",
+      "text": "Bundle listings identify included items, while accessories shown in product photos may be sold separately."
+    },
+    {
+      "id": "ecommerce-100",
+      "text": "Gift-wrap and gift-message options vary by seller and item, and gift receipts may be offered during checkout or in order details."
+    }
+  ]
+}

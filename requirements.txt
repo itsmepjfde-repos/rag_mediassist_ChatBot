@@ -3,3 +3,4 @@ openai
 python-dotenv
 sentence-transformers
 streamlit
+chromadb

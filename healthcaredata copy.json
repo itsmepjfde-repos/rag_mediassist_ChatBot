@@ -1,0 +1,404 @@
+{
+  "documents": [
+    {
+      "id": "healthcare-001",
+      "text": "Diabetes is a chronic condition that affects how the body processes blood sugar."
+    },
+    {
+      "id": "healthcare-002",
+      "text": "Type 2 diabetes is often associated with obesity, lack of exercise, and family history."
+    },
+    {
+      "id": "healthcare-003",
+      "text": "Regular monitoring of blood glucose levels is important for diabetes management."
+    },
+    {
+      "id": "healthcare-004",
+      "text": "High blood pressure usually develops without noticeable symptoms."
+    },
+    {
+      "id": "healthcare-005",
+      "text": "Untreated hypertension can increase the risk of heart disease and stroke."
+    },
+    {
+      "id": "healthcare-006",
+      "text": "Maintaining a healthy diet can help prevent several chronic illnesses."
+    },
+    {
+      "id": "healthcare-007",
+      "text": "Regular physical activity contributes to better cardiovascular health."
+    },
+    {
+      "id": "healthcare-008",
+      "text": "Annual health screenings can help detect diseases at an early stage."
+    },
+    {
+      "id": "healthcare-009",
+      "text": "Heart disease remains one of the leading causes of death worldwide."
+    },
+    {
+      "id": "healthcare-010",
+      "text": "Chest pain should always be evaluated by a healthcare professional."
+    },
+    {
+      "id": "healthcare-011",
+      "text": "A heart attack occurs when blood flow to part of the heart is blocked."
+    },
+    {
+      "id": "healthcare-012",
+      "text": "Smoking significantly increases the risk of cardiovascular disease."
+    },
+    {
+      "id": "healthcare-013",
+      "text": "High cholesterol can contribute to the narrowing of arteries."
+    },
+    {
+      "id": "healthcare-014",
+      "text": "Obesity is linked to diabetes, hypertension, and heart disease."
+    },
+    {
+      "id": "healthcare-015",
+      "text": "Asthma is a respiratory condition that causes narrowing of the airways."
+    },
+    {
+      "id": "healthcare-016",
+      "text": "Common asthma triggers include dust, pollen, and air pollution."
+    },
+    {
+      "id": "healthcare-017",
+      "text": "Inhalers are commonly prescribed to help manage asthma symptoms."
+    },
+    {
+      "id": "healthcare-018",
+      "text": "Chronic obstructive pulmonary disease affects breathing and lung function."
+    },
+    {
+      "id": "healthcare-019",
+      "text": "Lung infections may cause cough, fever, and breathing difficulties."
+    },
+    {
+      "id": "healthcare-020",
+      "text": "Persistent cough lasting more than three weeks should be medically evaluated."
+    },
+    {
+      "id": "healthcare-021",
+      "text": "Pneumonia is an infection that causes inflammation in the lungs."
+    },
+    {
+      "id": "healthcare-022",
+      "text": "Influenza is a contagious viral infection affecting the respiratory system."
+    },
+    {
+      "id": "healthcare-023",
+      "text": "Vaccination is one of the most effective methods of disease prevention."
+    },
+    {
+      "id": "healthcare-024",
+      "text": "Seasonal flu vaccines are updated periodically to protect against prevalent strains."
+    },
+    {
+      "id": "healthcare-025",
+      "text": "Handwashing helps reduce the spread of infectious diseases."
+    },
+    {
+      "id": "healthcare-026",
+      "text": "Viral infections generally do not respond to antibiotics."
+    },
+    {
+      "id": "healthcare-027",
+      "text": "Antibiotics should only be used when prescribed by a qualified healthcare provider."
+    },
+    {
+      "id": "healthcare-028",
+      "text": "Misuse of antibiotics can contribute to antibiotic resistance."
+    },
+    {
+      "id": "healthcare-029",
+      "text": "COVID-19 primarily affects the respiratory system."
+    },
+    {
+      "id": "healthcare-030",
+      "text": "Preventive measures can reduce the transmission of respiratory infections."
+    },
+    {
+      "id": "healthcare-031",
+      "text": "Kidney disease may develop gradually over several years."
+    },
+    {
+      "id": "healthcare-032",
+      "text": "Regular kidney function tests help monitor renal health."
+    },
+    {
+      "id": "healthcare-033",
+      "text": "Adequate hydration supports normal kidney function."
+    },
+    {
+      "id": "healthcare-034",
+      "text": "Liver disease can result from infections, alcohol abuse, or metabolic disorders."
+    },
+    {
+      "id": "healthcare-035",
+      "text": "Hepatitis refers to inflammation of the liver."
+    },
+    {
+      "id": "healthcare-036",
+      "text": "Routine blood tests can provide information about liver function."
+    },
+    {
+      "id": "healthcare-037",
+      "text": "Fatty liver disease is becoming increasingly common worldwide."
+    },
+    {
+      "id": "healthcare-038",
+      "text": "Limiting alcohol consumption can reduce the risk of liver damage."
+    },
+    {
+      "id": "healthcare-039",
+      "text": "Gallstones are hardened deposits that form within the gallbladder."
+    },
+    {
+      "id": "healthcare-040",
+      "text": "Severe abdominal pain may require medical investigation."
+    },
+    {
+      "id": "healthcare-041",
+      "text": "Cancer refers to uncontrolled growth of abnormal cells in the body."
+    },
+    {
+      "id": "healthcare-042",
+      "text": "Early detection often improves cancer treatment outcomes."
+    },
+    {
+      "id": "healthcare-043",
+      "text": "Breast cancer screening helps identify abnormalities at an early stage."
+    },
+    {
+      "id": "healthcare-044",
+      "text": "Lung cancer is strongly associated with tobacco use."
+    },
+    {
+      "id": "healthcare-045",
+      "text": "Family history may increase the risk of certain cancers."
+    },
+    {
+      "id": "healthcare-046",
+      "text": "Chemotherapy is one treatment option for some types of cancer."
+    },
+    {
+      "id": "healthcare-047",
+      "text": "Radiation therapy uses targeted radiation to destroy cancer cells."
+    },
+    {
+      "id": "healthcare-048",
+      "text": "Cancer treatment plans vary depending on the type and stage of disease."
+    },
+    {
+      "id": "healthcare-049",
+      "text": "Regular screening programmes can help detect cancer before symptoms appear."
+    },
+    {
+      "id": "healthcare-050",
+      "text": "Patients should discuss treatment options thoroughly with their healthcare team."
+    },
+    {
+      "id": "healthcare-051",
+      "text": "Arthritis is a condition that affects joints and mobility."
+    },
+    {
+      "id": "healthcare-052",
+      "text": "Osteoarthritis is caused by wear and tear of joint cartilage."
+    },
+    {
+      "id": "healthcare-053",
+      "text": "Rheumatoid arthritis is an autoimmune disease affecting the joints."
+    },
+    {
+      "id": "healthcare-054",
+      "text": "Physical therapy can improve strength and flexibility."
+    },
+    {
+      "id": "healthcare-055",
+      "text": "Exercise programmes should be tailored to individual health conditions."
+    },
+    {
+      "id": "healthcare-056",
+      "text": "Osteoporosis weakens bones and increases fracture risk."
+    },
+    {
+      "id": "healthcare-057",
+      "text": "Adequate calcium intake supports bone health."
+    },
+    {
+      "id": "healthcare-058",
+      "text": "Vitamin D plays an important role in maintaining strong bones."
+    },
+    {
+      "id": "healthcare-059",
+      "text": "Falls are a major cause of injury in older adults."
+    },
+    {
+      "id": "healthcare-060",
+      "text": "Balance exercises may help reduce fall risk."
+    },
+    {
+      "id": "healthcare-061",
+      "text": "Mental health is an important component of overall wellbeing."
+    },
+    {
+      "id": "healthcare-062",
+      "text": "Anxiety disorders can affect daily activities and quality of life."
+    },
+    {
+      "id": "healthcare-063",
+      "text": "Depression is a common but treatable mental health condition."
+    },
+    {
+      "id": "healthcare-064",
+      "text": "Stress management techniques may improve emotional wellbeing."
+    },
+    {
+      "id": "healthcare-065",
+      "text": "Sleep plays a critical role in physical and mental health."
+    },
+    {
+      "id": "healthcare-066",
+      "text": "Persistent sleep problems should be evaluated by a healthcare professional."
+    },
+    {
+      "id": "healthcare-067",
+      "text": "Cognitive behavioural therapy is commonly used to treat anxiety and depression."
+    },
+    {
+      "id": "healthcare-068",
+      "text": "Mental health support is available through various healthcare services."
+    },
+    {
+      "id": "healthcare-069",
+      "text": "Emotional wellbeing can influence physical health outcomes."
+    },
+    {
+      "id": "healthcare-070",
+      "text": "Seeking help early may improve recovery from mental health conditions."
+    },
+    {
+      "id": "healthcare-071",
+      "text": "Annual eye examinations can help detect vision problems early."
+    },
+    {
+      "id": "healthcare-072",
+      "text": "Diabetes can increase the risk of eye complications."
+    },
+    {
+      "id": "healthcare-073",
+      "text": "Cataracts can cause gradual clouding of vision."
+    },
+    {
+      "id": "healthcare-074",
+      "text": "Glaucoma may cause irreversible vision loss if left untreated."
+    },
+    {
+      "id": "healthcare-075",
+      "text": "Regular dental check-ups help maintain oral health."
+    },
+    {
+      "id": "healthcare-076",
+      "text": "Gum disease has been linked to several systemic health conditions."
+    },
+    {
+      "id": "healthcare-077",
+      "text": "Healthy eating habits support oral health and overall wellbeing."
+    },
+    {
+      "id": "healthcare-078",
+      "text": "Excessive sugar consumption can contribute to tooth decay."
+    },
+    {
+      "id": "healthcare-079",
+      "text": "Preventive healthcare aims to reduce the likelihood of disease."
+    },
+    {
+      "id": "healthcare-080",
+      "text": "Lifestyle factors play a major role in long-term health outcomes."
+    },
+    {
+      "id": "healthcare-081",
+      "text": "Telemedicine allows patients to consult healthcare providers remotely."
+    },
+    {
+      "id": "healthcare-082",
+      "text": "Digital health records improve access to patient information."
+    },
+    {
+      "id": "healthcare-083",
+      "text": "Appointment scheduling systems help streamline hospital operations."
+    },
+    {
+      "id": "healthcare-084",
+      "text": "Emergency departments provide immediate care for urgent medical conditions."
+    },
+    {
+      "id": "healthcare-085",
+      "text": "Intensive care units treat patients requiring close monitoring."
+    },
+    {
+      "id": "healthcare-086",
+      "text": "Laboratory testing supports accurate diagnosis and treatment planning."
+    },
+    {
+      "id": "healthcare-087",
+      "text": "Medical imaging helps physicians visualise structures inside the body."
+    },
+    {
+      "id": "healthcare-088",
+      "text": "MRI scans provide detailed images of soft tissues and organs."
+    },
+    {
+      "id": "healthcare-089",
+      "text": "CT scans are commonly used to evaluate internal injuries and diseases."
+    },
+    {
+      "id": "healthcare-090",
+      "text": "Ultrasound imaging is frequently used for non-invasive diagnostic evaluation."
+    },
+    {
+      "id": "healthcare-091",
+      "text": "Health insurance may cover consultations, procedures, and hospitalisation costs."
+    },
+    {
+      "id": "healthcare-092",
+      "text": "Insurance coverage varies depending on the policy and provider."
+    },
+    {
+      "id": "healthcare-093",
+      "text": "Patients should verify coverage details before elective procedures."
+    },
+    {
+      "id": "healthcare-094",
+      "text": "Hospital discharge instructions help support recovery at home."
+    },
+    {
+      "id": "healthcare-095",
+      "text": "Follow-up appointments are important for monitoring treatment progress."
+    },
+    {
+      "id": "healthcare-096",
+      "text": "Medication adherence improves the effectiveness of treatment plans."
+    },
+    {
+      "id": "healthcare-097",
+      "text": "Some medications may cause side effects that require medical attention."
+    },
+    {
+      "id": "healthcare-098",
+      "text": "Healthcare decisions should always be based on professional medical advice."
+    },
+    {
+      "id": "healthcare-099",
+      "text": "Preventive care can improve quality of life and reduce healthcare costs."
+    },
+    {
+      "id": "healthcare-100",
+      "text": "Understanding common diseases empowers individuals to make informed health decisions."
+    }
+  ]
+}
